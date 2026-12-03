@@ -1,0 +1,15 @@
+{
+  "name": "dmcal",
+  "description": "dmcal (https://dmcal.lukantan.com) for Claude: a connector and skills for tabletop DMs.",
+  "owner": { "name": "dmcal" },
+  "plugins": [
+    {
+      "name": "dmcal",
+      "description": "Connect Claude to dmcal: write session recaps, publish a player wiki from your notes, and schedule sessions.",
+      "version": "1.0.0",
+      "source": "./plugins/dmcal",
+      "author": { "name": "dmcal" },
+      "homepage": "https://dmcal.lukantan.com/claude.html"
+    }
+  ]
+}

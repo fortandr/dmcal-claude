@@ -1,0 +1,10 @@
+{
+  "name": "dmcal",
+  "description": "Connect Claude to dmcal: write session recaps, publish a player wiki from your notes, and schedule sessions.",
+  "version": "1.0.0",
+  "author": { "name": "dmcal" },
+  "homepage": "https://dmcal.lukantan.com/claude.html",
+  "repository": "https://github.com/fortandr/dmcal-claude",
+  "license": "MIT",
+  "keywords": ["dnd", "ttrpg", "scheduling", "wiki", "dungeon-master"]
+}
